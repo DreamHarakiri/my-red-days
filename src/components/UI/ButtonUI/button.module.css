@@ -1,0 +1,60 @@
+.button {
+  font-family: 'Inter', sans-serif;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  width: 100%;
+  max-width: 300px;
+  font-size: 16px;
+}
+
+.primary {
+  background-color: #F48FB1;
+  color: white;
+  border: none;
+}
+
+.primary:hover {
+  background-color: #e85c7c;
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.primary:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(244, 143, 177, 0.4);
+}
+
+.secondary {
+  background-color: transparent;
+  color: #333333;
+  border: 2px solid #F48FB1;
+}
+
+.secondary:hover {
+  background-color: #EBDDF4;
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.secondary:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(244, 143, 177, 0.4);
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .button {
+    font-size: 15px;
+    padding: 10px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .button {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+}

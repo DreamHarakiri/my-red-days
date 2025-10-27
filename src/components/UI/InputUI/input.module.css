@@ -1,0 +1,42 @@
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+  width: 100%;
+}
+
+.label {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #333333;
+}
+
+.input {
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid #888888;
+  font-family: 'Inter', sans-serif;
+  transition: border-color 0.3s ease, box-shadow 0.2s ease;
+  font-size: 16px;
+}
+
+.input:focus {
+  border-color: #F48FB1;
+  box-shadow: 0 0 0 3px rgba(244, 143, 177, 0.3);
+  outline: none;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .input {
+    font-size: 15px;
+    padding: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .input {
+    font-size: 14px;
+    padding: 6px;
+  }
+}

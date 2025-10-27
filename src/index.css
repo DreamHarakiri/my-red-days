@@ -1,0 +1,84 @@
+/* ===== Глобальные цвета ===== */
+
+:root {
+  --color-primary: #F48FB1;       /* пастельный розовый */
+  --color-secondary: #EBDDF4;     /* лавандовый */
+  --color-accent: #4A4A68;        /* тёмно-сливовый */
+  --color-background: #FFF8F9;    /* молочный фон */
+  --color-text: #333333;          /* основной текст */
+  --color-muted: #888888;         /* вторичный текст */
+}
+
+
+/* ===== Сброс и базовая настройка ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #FFF8F9;
+  color: #333333;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ===== Ссылки ===== */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Кнопки ===== */
+button {
+  font-family: inherit;
+  font-size: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* ===== Формы ===== */
+input, textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+  border: none;
+  outline: none;
+}
+
+/* ===== Адаптивные контейнеры ===== */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* ===== Анимации переходов ===== */
+.transition {
+  transition: all 0.3s ease;
+}
+
+/* ===== Медиа-запросы ===== */
+@media (max-width: 768px) {
+  html {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  html {
+    font-size: 14px;
+  }
+}
